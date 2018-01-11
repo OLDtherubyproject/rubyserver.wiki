@@ -1,15 +1,15 @@
 ## **The RubyServer Wiki**
 
 **Compiling**: Compile the source code into an executable file to run the server
-* Arch Linux
-* CentOS
-* Debian GNU/Linux
-* Fedora
-* FreeBSD
-* Gentoo
-* Mac OS X
-* Ubuntu
-* Windows
+* [Arch Linux](https://github.com/RubyServer/rubyserver/wiki/Compiling-on-Arch-Linux)
+* [CentOS](https://github.com/RubyServer/rubyserver/wiki/Compiling-on-CentOS)
+* [Debian GNU/Linux](https://github.com/RubyServer/rubyserver/wiki/Compiling-on-Debian-GNU-Linux)
+* [Fedora](https://github.com/RubyServer/rubyserver/wiki/Compiling-on-Fedora)
+* [FreeBSD](https://github.com/RubyServer/rubyserver/wiki/Compiling-on-FreeBSD)
+* [Gentoo](https://github.com/RubyServer/rubyserver/wiki/Compiling-on-Gentoo)
+* [Mac OS X](https://github.com/RubyServer/rubyserver/wiki/Compiling-on-Mac-OS-X)
+* [Ubuntu](https://github.com/RubyServer/rubyserver/wiki/Compiling-on-Ubuntu)
+* [Windows](https://github.com/RubyServer/rubyserver/wiki/Compiling-on-Windows)
 
 **Scripting**: The scripting interface in TRS is supported by the Lua language where you can customize the server with scripts.
 * actions
