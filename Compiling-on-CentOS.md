@@ -16,7 +16,7 @@ $ git clone --recursive https://github.com/RubyServer/rubyserver.git
 **3. Generate the build files**
 
 ```shell
-$ cd forgottenserver
+$ cd rubyserver
 $ mkdir build && cd build
 $ cmake ..
 ```
