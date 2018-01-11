@@ -1,4 +1,6 @@
 # Compiling
+**[[Compiling]]**
+
 **[[Compiling on Arch Linux]]**
 
 **[[Compiling on CentOS]]**
