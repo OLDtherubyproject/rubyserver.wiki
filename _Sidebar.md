@@ -1,18 +1,18 @@
 # Compiling
-[[Compiling on Arch Linux]]
+**[[Compiling on Arch Linux]]**
 
-[[Compiling on CentOS]]
+**[[Compiling on CentOS]]**
 
-[[Compiling on Debian GNU Linux]]
+**[[Compiling on Debian GNU Linux]]**
 
-[[Compiling on Fedora]]
+**[[Compiling on Fedora]]**
 
-[[Compiling on FreeBSD]]
+**[[Compiling on FreeBSD]]**
 
-[[Compiling on Gentoo]]
+**[[Compiling on Gentoo]]**
 
-[[Compiling on Mac OS X]]
+**[[Compiling on Mac OS X]]**
 
-[[Compiling on Ubuntu]]
+**[[Compiling on Ubuntu]]**
 
-[[Compiling on Windows]]
+**[[Compiling on Windows]]**
