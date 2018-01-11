@@ -1,0 +1,44 @@
+The Ruby Server can be compiled on a variety of operating systems. We currently provide build instructions for the following systems:
+
+* [[ Compiling on Arch Linux ]]
+* [[ Compiling on Debian GNU/Linux ]]
+* [[ Compiling on Fedora ]]
+* [[ Compiling on FreeBSD ]]
+* [[ Compiling on Gentoo ]]
+* [[ Compiling on Mac OS X ]]
+* [[ Compiling on Ubuntu ]]
+* [[ Compiling on Windows ]]
+
+No worries if your system is not listed above, chances are that it can be compiled on your system anyway, but you will have to download and install the required software and libraries on your own. If your system has a package manager, you could save a couple of hours by installing them from the package manager instead of manually downloading and compiling the packages from their respective websites.
+
+To download the source code, you will need Git (alternatively download a copy from GitHub and skip this step). Once you have installed Git, run this command to download a copy of the source code:
+
+```$ git clone --recursive https://github.com/RubyServer/rubyserver.git```
+
+To compile the required libraries and The Ruby Server, you will need a compiler and a set of libraries. We recommend 
+[GCC](http://gcc.gnu.org/) or [Clang](http://clang.llvm.org/).
+
+You will have to install [CMake](http://www.cmake.org/) to generate build files for your compiler.
+
+The following libraries are required to compile The Ruby Server:
+
+* [Boost](https://boost.org/)
+* [GMP](https://gmplib.org/)
+* [LUA](http://www.lua.org/)
+* [MySQL C connector](https://dev.mysql.com/downloads/connector/c/)
+* [PlugiXML](http://pugixml.org/)
+
+Once you have installed all the libraries, create a directory with the name "build" in the root directory of the rubyserver directory that you downloaded using Git. Now target the parent directory from the build directory using CMake to generate the build files. If you are using the CMake GUI, it could look like this:
+
+```
+"Where is the source code: ~/rubyserver"
+"Where to build the binaries: ~/rubyserver/build/"
+```
+
+If you are using a command-line interface it could look like this:
+
+```
+user@host:~/projects/rubyserver/build$ cmake ..
+```
+
+After successfully running CMake, your compiler should be ready to compile The RubyServer from the build files generated in the build directory.
