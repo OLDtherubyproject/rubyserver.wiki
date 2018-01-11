@@ -1,4 +1,4 @@
-## **The RubyServer Wiki**
+## **The Ruby Server Wiki**
 
 **Compiling**: Compile the source code into an executable file to run the server
 * [Arch Linux](https://github.com/RubyServer/rubyserver/wiki/Compiling-on-Arch-Linux)
